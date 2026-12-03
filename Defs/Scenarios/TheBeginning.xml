@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <!--
-    A copy of Vanilla Factions Expanded - Tribals' "Wild Men" scenario (see its
-    1.6/Defs/ScenarioDefs/Scenarios.xml): same VFET_WildMen faction and its ideo culture
-    lock/classic mode, restricted to two starting people (ages 18-30) instead of three, with
-    Genesis's own flavor text, no starting equipment, no forced health conditions, and no
-    periodic wild man incident.
-  -->
+  <!-- Copy of Vanilla Factions Expanded - Tribals' Wild Men scenario with two starting people, no starting equipment, no forced health conditions and no periodic wild man incident. -->
   <ScenarioDef ParentName="ScenarioBase">
     <defName>Genesis_TheBeginning</defName>
     <label>The Beginning</label>
