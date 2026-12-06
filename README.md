@@ -16,3 +16,7 @@ Begin with two young people, no memories, no equipment, and almost no knowledge 
 - Receive 220 scattered wood near your starting location—then build your future from nothing.
 
 Your colonists initially lack basic abilities such as sowing, doctoring, and hunting. This is an intentionally difficult start built around slow discovery and survival.
+
+## Discord
+
+Questions, bug reports and suggestions are welcome on [Discord](https://discord.gg/3Sfwq5C7np).
